@@ -177,7 +177,7 @@ jobs:
         with:
           xcode-version: 16.1   # https://stackoverflow.com/a/79395186
       - name: Cache KMP tooling
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/.konan
@@ -242,7 +242,7 @@ jobs:
         with:
           cache-cleanup: always
       - name: Cache KMP tooling
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: |
             ~/.konan
